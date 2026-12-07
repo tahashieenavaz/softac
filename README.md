@@ -51,3 +51,13 @@ In this paper, we propose soft actor-critic, an off-policy actor-critic deep RL 
 
 By combining off-policy updates with a stable stochastic actor-critic formulation, our method achieves state-of-the-art performance on a range of continuous control benchmark tasks, outperforming prior on-policy and off-policy methods. Furthermore, we demonstrate that, in contrast to other off-policy algorithms, our approach is very stable, achieving very similar performance across different random seeds.
 
+## Reference
+
+```bibtex
+@misc{1801.01290,
+    Title = {Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor},
+    Author = {Tuomas Haarnoja and Aurick Zhou and Pieter Abbeel and Sergey Levine},
+    Year = {2018},
+    Eprint = {arXiv:1801.01290},
+}
+```
